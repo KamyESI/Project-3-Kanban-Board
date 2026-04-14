@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <title>Kanban Board</title>
+  </head>
+  <body>
+    <main class="main-container">
+      <h1>Simple Kanban Board</h1>
+      <article class="board">
+        <!-- LIST 1 -->
+        <section id="todo-list" class="list todo-list">
+          <h2>To Do</h2>
+          <div id="card-1" class="card" draggable="true">Wash dishes</div>
+          <div id="card-2" class="card" draggable="true">buy groceries</div>
+          <div id="card-3" class="card" draggable="true">Learn To code</div>
+          <div id="card-3" class="card" draggable="true">
+            Prepare girls to sleep
+          </div>
+          <div id="card-3" class="card" draggable="true">Prayer</div>
+          <div id="card-3" class="card" draggable="true">Wash clothes</div>
+        </section>
+
+        <!-- LIST 2 -->
+        <section id="progress-list" class="list progress-list">
+          <h2>In Progress</h2>
+        </section>
+
+        <!-- LIST 3 -->
+        <section id="done-list" class="list done-list">
+          <h2>Done</h2>
+        </section>
+      </article>
+    </main>
+    <script type="module" src="index.js"></script>
+  </body>
+</html>
